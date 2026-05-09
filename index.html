@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Swiggy Landing Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#fff;
+      color:#111;
+    }
+
+    header{
+      width:100%;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:absolute;
+      top:0;
+      left:0;
+      z-index:100;
+    }
+
+    .logo{
+      font-size:34px;
+      font-weight:700;
+      color:#fc8019;
+    }
+
+    nav a{
+      text-decoration:none;
+      margin-left:25px;
+      color:white;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffd2ad;
+    }
+
+    .hero{
+      width:100%;
+      min-height:100vh;
+      background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:0 8%;
+    }
+
+    .hero-content{
+      max-width:850px;
+      color:white;
+    }
+
+    .hero-content h1{
+      font-size:68px;
+      line-height:85px;
+      margin-bottom:25px;
+      font-weight:700;
+    }
+
+    .hero-content p{
+      font-size:22px;
+      margin-bottom:40px;
+      line-height:35px;
+      color:#f3f3f3;
+    }
+
+    .search-box{
+      width:100%;
+      background:white;
+      border-radius:14px;
+      padding:12px;
+      display:flex;
+      align-items:center;
+      gap:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .search-box input{
+      flex:1;
+      border:none;
+      outline:none;
+      font-size:18px;
+      padding:15px;
+    }
+
+    .search-btn{
+      background:#fc8019;
+      border:none;
+      color:white;
+      padding:16px 35px;
+      border-radius:10px;
+      font-size:17px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .search-btn:hover{
+      background:#e56f0d;
+    }
+
+    .categories{
+      width:85%;
+      margin:80px auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+      font-size:24px;
+    }
+
+    .card-content p{
+      color:#666;
+      line-height:28px;
+      font-size:15px;
+    }
+
+    .features{
+      width:85%;
+      margin:auto;
+      padding-bottom:80px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .feature-box{
+      background:#fff7f0;
+      padding:35px 25px;
+      border-radius:18px;
+      text-align:center;
+    }
+
+    .feature-box h2{
+      font-size:45px;
+      color:#fc8019;
+      margin-bottom:10px;
+    }
+
+    .feature-box p{
+      color:#555;
+      line-height:28px;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:40px;
+    }
+
+    @media(max-width:900px){
+
+      .hero-content h1{
+        font-size:48px;
+        line-height:62px;
+      }
+
+      .hero-content p{
+        font-size:18px;
+      }
+
+      .search-box{
+        flex-direction:column;
+      }
+
+      .search-btn{
+        width:100%;
+      }
+
+      nav{
+        display:none;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+
+    <div class="logo">
+      Swiggy
+    </div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Restaurants</a>
+      <a href="#">Offers</a>
+      <a href="#">Help</a>
+      <a href="#">Cart</a>
+    </nav>
+
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>
+        Order Food <br>
+        Anytime & Anywhere
+      </h1>
+
+      <p>
+        Discover the best restaurants, fast delivery,
+        and delicious meals right at your doorstep.
+      </p>
+
+      <div class="search-box">
+
+        <input type="text" placeholder="Enter your delivery location">
+
+        <button class="search-btn">
+          Find Food
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="categories">
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop" alt="Pizza">
+
+      <div class="card-content">
+        <h3>Pizza</h3>
+        <p>
+          Hot and cheesy pizzas delivered fresh and fast.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200&auto=format&fit=crop" alt="Burger">
+
+      <div class="card-content">
+        <h3>Burgers</h3>
+        <p>
+          Juicy burgers loaded with delicious flavors.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1604908176997-4311cf0f43a1?q=80&w=1200&auto=format&fit=crop" alt="Biryani">
+
+      <div class="card-content">
+        <h3>Biryani</h3>
+        <p>
+          Authentic biryani with rich spices and aroma.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop" alt="Fries">
+
+      <div class="card-content">
+        <h3>Snacks</h3>
+        <p>
+          Crispy snacks and quick bites for every mood.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="features">
+
+    <div class="feature-box">
+      <h2>500+</h2>
+      <p>Restaurants available in your city.</p>
+    </div>
+
+    <div class="feature-box">
+      <h2>30 Min</h2>
+      <p>Fast delivery to your doorstep.</p>
+    </div>
+
+    <div class="feature-box">
+      <h2>24/7</h2>
+      <p>Order food anytime you want.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Swiggy Clone. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
